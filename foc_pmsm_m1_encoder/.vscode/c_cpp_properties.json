@@ -1,0 +1,31 @@
+{
+    "configurations": [
+        {
+            "name": "STM32G4x",
+            "defines": [
+                "ARM_MATH_CM4", 
+                "USE_HAL_DRIVER", 
+                "STM32G474xx",
+                "__clang__",
+                "__ARMCC_VERSION = 6010050"
+            ],
+            "includePath": [
+                "C:/Users/Zack/AppData/Local/Keil_v5/ARM/ARMCLANG/include",
+                "${workspaceFolder}/Inc",
+                "${workspaceFolder}/Drivers/STM32G4xx_HAL_Driver/Inc",
+                "${workspaceFolder}/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy",
+                "${workspaceFolder}/Drivers/CMSIS/Device/ST/STM32G4xx/Include",
+                "${workspaceFolder}/Drivers/CMSIS/Include",
+                "${workspaceFolder}/Drivers/CMSIS/Device/ST/STM32G4xx/Include",
+                "${workspaceFolder}/Drivers/CMSIS/DSP/Include",
+                "${workspaceFolder}/MCSDK_v6.4.1-Full/MotorControl/MCSDK/MCLib/Any/Inc",
+                "${workspaceFolder}/MCSDK_v6.4.1-Full/MotorControl/MCSDK/MCLib/G4xx/Inc"
+            ],
+            "intelliSenseMode": "clang-arm",
+            "compilerPath": "C:\\Users\\Zack\\AppData\\Local\\Keil_v5\\ARM\\ARMCLANG\\bin\\armclang.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++14"
+        }
+    ],
+    "version": 4
+}
